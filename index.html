@@ -7,13 +7,14 @@
   <title>Emprender con Poco</title>
 
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
 
 <header class="topbar">
   <div class="brand">
-    <div class="logo">⚡</div>
+    <div class="icon">⚡</div>
+
     <div>
       <div class="title">Emprender con Poco</div>
       <div class="subtitle">Validá rápido · Evitá estafas · Bajá el riesgo</div>
@@ -30,35 +31,45 @@
 
 <main>
 
+
 <section id="inicio" class="section">
-  <h1>Emprender con poca plata (sin humo)</h1>
-  <p>
-    Si hoy tenés poco capital, el objetivo no es “hacerse rico rápido”.
-    El objetivo es <strong>no perder plata</strong>.
-  </p>
+  <div class="card">
+    <h1>Emprender con poca plata (sin humo)</h1>
+    <p>
+      Si hoy tenés poco capital, el objetivo no es “hacerse rico rápido”.
+      El objetivo es <strong>no perder plata</strong>.
+    </p>
+  </div>
 </section>
 
 <section id="generador" class="section">
-  <h2>Generador por presupuesto</h2>
+  <div class="card">
+    <h2>Generador por presupuesto</h2>
 
-  <label>Elegí tu presupuesto:</label>
-  <select id="presupuesto">
-    <option value="">Seleccionar</option>
-    <option value="0">0 pesos</option>
-    <option value="1-10k">$1.000 a $10.000</option>
-    <option value="10-50k">$10.000 a $50.000</option>
-    <option value="50-300k">$50.000 a $300.000</option>
-  </select>
+    <label>Elegí tu presupuesto:</label>
+    <select id="presupuesto">
+      <option value="">Seleccionar</option>
+      <option value="0">0 pesos</option>
+      <option value="1-10k">$1.000 a $10.000</option>
+      <option value="10-50k">$10.000 a $50.000</option>
+      <option value="50-300k">$50.000 a $300.000</option>
+    </select>
 
-  <button id="btnGenerar">Generar</button>
-  <div id="resultado"></div>
+    <button id="btnGenerar">Generar</button>
+    <div id="resultado"></div>
+  </div>
 </section>
+
 
 <section id="licencia" class="section">
-  <h2>Licencia</h2>
-  <p>Contenido bajo licencia <strong>CC0</strong> (uso libre).</p>
-  <p>Código bajo licencia <strong>MIT</strong>.</p>
+  <div class="card">
+    <h2>Licencia</h2>
+    <p>Contenido bajo licencia <strong>CC0</strong> (uso libre).</p>
+    <p>Código bajo licencia <strong>MIT</strong>.</p>
+  </div>
 </section>
+
+
 
 </main>
 
